@@ -1,0 +1,87 @@
+@import url("https://fonts.googleapis.com/css2?family=Sansation:ital,wght@0,300;0,400;0,700;1,300;1,400;1,700&display=swap");
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+body {
+  margin: 1rem;
+  background-color: #1f1f1f;
+  color: whitesmoke;
+  font-family: "Sansation", sans-serif;
+  font-style: normal;
+}
+header {
+  text-align: center;
+  margin-bottom: 1rem;
+}
+header h3 {
+  font-weight: 100;
+  opacity: 0.5;
+}
+.container {
+  max-width: 80vw;
+  margin: 0 auto;
+  padding: 1rem;
+}
+
+.container .timeline-item {
+  display: flex;
+  align-items: center;
+  margin-bottom: 2rem;
+}
+.date {
+  width: 150px;
+  text-align: right;
+}
+.timeline-line {
+  margin-left: 2rem;
+  margin-right: 4rem;
+  position: relative;
+  width: 20px;
+  display: flex;
+  justify-content: center;
+}
+.timeline-line::before {
+  content: "";
+  background-color: aliceblue;
+  width: 2px;
+  position: absolute;
+  top: -1.55rem;
+  bottom: -1.55rem;
+  left: 50%;
+  transform: translate(-50%);
+}
+.dot {
+  position: relative;
+  width: 10px;
+  height: 10px;
+  background-color: white;
+  border-radius: 50%;
+  z-index: 1;
+}
+
+.details {
+  flex: 1;
+  margin-left: 0.75rem;
+}
+
+.button {
+  display: flex;
+  justify-content: center;
+  margin-top: 0.45rem;
+}
+button {
+  cursor: pointer;
+  background-color: white;
+  color: black;
+  padding: 0.75rem;
+  border-radius: 12px;
+  font-size: 1rem;
+  border: none;
+}
+button:hover {
+  background-color: black;
+  color: white;
+  transition: all 0.55s;
+}
